@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Form</title>
+<style>
+body{margin:0;min-height:100vh;display:flex;justify-content:center;align-items:center;
+background:linear-gradient(135deg,#fcefee,#e8f3f8);font-family:Segoe UI;}
+form{background:#fff;padding:2rem;width:100%;max-width:380px;
+border-radius:12px;box-shadow:0 15px 30px rgba(0,0,0,.1);}
+h2{text-align:center;color:#6b5b95;}
+label{display:block;margin-top:1rem;color:#555;font-weight:600;}
+input{width:100%;padding:.7rem;border-radius:8px;border:2px solid #ddd;
+background:#fafafa;transition:.3s;}
+input:focus{outline:none;border-color:#a3c4f3;}
+input:valid{border-color:#b8e0d2;}
+input:invalid:not(:focus):not(:placeholder-shown){border-color:#f4b6c2;}
+button{margin-top:1.5rem;width:100%;padding:.8rem;border:none;
+border-radius:10px;background:linear-gradient(135deg,#a3c4f3,#b8e0d2);
+font-size:1rem;cursor:pointer;}
+</style>
+</head>
+<body>
+<form>
+<h2>Student Registration</h2>
+<label>Name</label>
+<input type="text" required minlength="3" pattern="[A-Za-z\s]+" placeholder="Full name">
+<label>Email</label>
+<input type="email" required placeholder="example@email.com">
+<label>Age</label>
+<input type="number" required min="18" max="60" placeholder="18 - 60">
+<button type="submit">Register</button>
+</form>
+</body>
+</html>
